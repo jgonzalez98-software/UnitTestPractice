@@ -20,3 +20,27 @@ TEST(PasswordTest, single_letter_password)
 	int actual = my_password.count_leading_characters("Z");
 	ASSERT_EQ(1, actual);
 }
+
+TEST(PasswordTest, single_letter_password)
+{
+        Password my_password;
+        ASSERT_EQ(2, my_password.count_leading_characters("aab"));
+}
+
+TEST(PasswordTest, single_letter_password)
+{
+        Password my_password;
+        ASSERT_EQ(3, my_password.count_leading_characters("aaa"));
+}
+
+TEST(PasswordTest, single_letter_password)
+{
+        Password my_password;
+        ASSERT_EQ(2, my_password.count_leading_characters("aabaaaaa"));
+}
+
+TEST(PasswordTest, single_letter_password)
+{
+        Password my_password;
+        ASSERT_EQ(1, my_password.count_leading_characters("aA"));
+}
